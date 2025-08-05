@@ -8,8 +8,10 @@ obj/
 *.suo
 *.cache
 *.pdb
-*.dll
 *.exe
+
+# Include the main mod DLL for distribution
+!TCGMusicMod.dll
 
 # JetBrains Rider
 .idea/
